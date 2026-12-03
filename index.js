@@ -1,3 +1,4 @@
+//function
 function hitungLuas(r) {
   if (r % 7 === 0) {
     pi = 22 / 7;
@@ -21,7 +22,7 @@ console.log("Luas = " + hitungLuas(5));
 console.log("Keliling = " + hitungKeliling(7));
 
 
-//minitask 1
+//javascript 1
 // const r = 7;
 // let pi;
 // if (r % 7 === 0) {
