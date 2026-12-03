@@ -24,33 +24,11 @@ const calculateCircle = {
     console.log("Circumference = " + this.circumference());
   },
 };
-
 calculateCircle.show();
-
-//minitask
-// function calculateArea(r) {
-//   let pi;
-//   if (r % 7 === 0) {
-//     pi = 22 / 7;
-//   } else {
-//     pi = 3.14;
-//   }
-//   area = pi * r * r;
-//   return area;
-// }
-
-// function calculateCircumference(r) {
-//   let pi;
-//   if (r % 7 === 0) {
-//     pi = 22 / 7;
-//   } else {
-//     pi = 3.14;
-//   }
-//   circumference = 2 * pi * r;
-//   return circumference;
-// }
-// console.log("Area = " + calculateArea(5));
-// console.log("Circumference = " + calculateCircumference(7));
+calculateCircle.r = 14;
+calculateCircle.show();
+calculateCircle.r = 10;
+calculateCircle.show();
 
 //minitask
 // function calculateArea(r) {
