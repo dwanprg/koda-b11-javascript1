@@ -10,25 +10,25 @@ function calculateCirlcle(r, cb) {
 }
 
 function area(r, pi) {
-  area = "Area = " + pi * r * r;
+  let area = pi * r * r;
   return area;
 }
 
 function circumference(r, pi) {
-  circumference = "Circumference = " + 2 * pi * r;
+  let circumference = 2 * pi * r;
   return circumference;
 }
 
-calculateCirlcle(7, area);
-calculateCirlcle(7, circumference);
+calculateCirlcle(7, area); // Result Area
+calculateCirlcle(7, circumference); // Result Circumference
 
 
 
 
 
 
-//===================================================================================================================
-//method lingkaran
+//===================================================================================================
+//minitask
 // const calculateCircle = {
 //   r: 7,
 //   pi: function () {
@@ -41,11 +41,11 @@ calculateCirlcle(7, circumference);
 //     return pi;
 //   },
 //   area: function () {
-//     area = this.pi() * this.r * this.r;
+//     let area = this.pi() * this.r * this.r;
 //     return area;
 //   },
 //   circumference: function () {
-//     circumference = 2 * this.pi() * this.r;
+//     let circumference = 2 * this.pi() * this.r;
 //     return circumference;
 //   },
 //   show: function () {
@@ -67,7 +67,7 @@ calculateCirlcle(7, circumference);
 //   } else {
 //     pi = 3.14;
 //   }
-//   area = pi * r * r;
+//   let area = pi * r * r;
 //   return area;
 // }
 
@@ -78,7 +78,7 @@ calculateCirlcle(7, circumference);
 //   } else {
 //     pi = 3.14;
 //   }
-//   circumference = 2 * pi * r;
+//   let circumference = 2 * pi * r;
 //   return circumference;
 // }
 // console.log("Area = " + calculateArea(5));
@@ -92,7 +92,7 @@ calculateCirlcle(7, circumference);
 //   } else {
 //     pi = 3.14;
 //   }
-//   area = pi * r * r;
+//   let area = pi * r * r;
 //   return area;
 // }
 
@@ -103,7 +103,7 @@ calculateCirlcle(7, circumference);
 //   } else {
 //     pi = 3.14;
 //   }
-//   circumference = 2 * pi * r;
+//   let circumference = 2 * pi * r;
 //   return circumference;
 // }
 // console.log("Area = " + calculateArea(5));
@@ -117,7 +117,7 @@ calculateCirlcle(7, circumference);
 // } else {
 //   pi = 3.14;
 // }
-// const luas = pi * r * r;
-// const keliling = 2 * pi * r;
+// let luas = pi * r * r;
+// let keliling = 2 * pi * r;
 // console.log("Luas : " + luas);
 // console.log("Keliling : " + keliling);
