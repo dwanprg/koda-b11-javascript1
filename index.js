@@ -1,5 +1,6 @@
-//function
+//function lingkaran
 function calculateArea(r) {
+  let pi;
   if (r % 7 === 0) {
     pi = 22 / 7;
   } else {
@@ -10,6 +11,7 @@ function calculateArea(r) {
 }
 
 function calculateCircumference(r) {
+  let pi;
   if (r % 7 === 0) {
     pi = 22 / 7;
   } else {
