@@ -26,3 +26,11 @@ o1-->o2
 o2-->s2
 
 ```
+
+## DESKRIPTIF MENGHITUNG LUAS DAN KELILING LINGKARAN
+
+1. membuat program dengan object beserta isinya yaitu atribut dan method
+2. didalam method area, circumference, dan show terdapat function.
+3. didalam function terdapat proses struktur percabangan, perhitungan luas keliling, dan menampilkan hasilnya.
+4. diluar object calculateCircle terdapat calculateCircle.show() untuk menampilkan hasil dari perhitungan luas dan keliling.
+
