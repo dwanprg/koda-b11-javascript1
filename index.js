@@ -1,6 +1,5 @@
 //method lingkaran
 const calculateCircle = {
-  name: "Cicle",
   r: 7,
   pi: function () {
     let pi;
