@@ -2,24 +2,21 @@
 const calculateCircle = {
   name: "Cicle",
   r: 7,
-  area: function () {
+  pi: function () {
     let pi;
     if (this.r % 7 === 0) {
       pi = 22 / 7;
     } else {
       pi = 3.14;
     }
-    area = pi * this.r * this.r;
+    return pi;
+  },
+  area: function () {
+    area = this.pi() * this.r * this.r;
     return area;
   },
   circumference: function () {
-    let pi;
-    if (this.r % 7 === 0) {
-      pi = 22 / 7;
-    } else {
-      pi = 3.14;
-    }
-    circumference = 2 * pi * this.r;
+    circumference = 2 * this.pi() * this.r;
     return circumference;
   },
   show: function () {
@@ -27,7 +24,33 @@ const calculateCircle = {
     console.log("Circumference = " + this.circumference());
   },
 };
+
 calculateCircle.show();
+
+//minitask
+// function calculateArea(r) {
+//   let pi;
+//   if (r % 7 === 0) {
+//     pi = 22 / 7;
+//   } else {
+//     pi = 3.14;
+//   }
+//   area = pi * r * r;
+//   return area;
+// }
+
+// function calculateCircumference(r) {
+//   let pi;
+//   if (r % 7 === 0) {
+//     pi = 22 / 7;
+//   } else {
+//     pi = 3.14;
+//   }
+//   circumference = 2 * pi * r;
+//   return circumference;
+// }
+// console.log("Area = " + calculateArea(5));
+// console.log("Circumference = " + calculateCircumference(7));
 
 //minitask
 // function calculateArea(r) {
