@@ -1,25 +1,25 @@
 //function
-function hitungLuas(r) {
+function calculateArea(r) {
   if (r % 7 === 0) {
     pi = 22 / 7;
   } else {
     pi = 3.14;
   }
-  luas = pi * r * r;
-  return luas;
+  area = pi * r * r;
+  return area;
 }
 
-function hitungKeliling(r) {
+function calculateCircumference(r) {
   if (r % 7 === 0) {
     pi = 22 / 7;
   } else {
     pi = 3.14;
   }
-  keliling = 2 * pi * r;
-  return keliling;
+  circumference = 2 * pi * r;
+  return circumference;
 }
-console.log("Luas = " + hitungLuas(5));
-console.log("Keliling = " + hitungKeliling(7));
+console.log("Area = " + calculateArea(5));
+console.log("Circumference = " + calculateCircumference(7));
 
 
 //javascript 1
