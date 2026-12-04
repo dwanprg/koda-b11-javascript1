@@ -34,3 +34,10 @@ o2-->s2
 3. didalam function terdapat proses struktur percabangan, perhitungan luas keliling, dan menampilkan hasilnya.
 4. diluar object calculateCircle terdapat calculateCircle.show() untuk menampilkan hasil dari perhitungan luas dan keliling.
 
+## DESKRIPTIF CALLBACK MENGHITUNG LUAS DAN KELILING LINGKARAN
+
+1. membuat program dengan callback yang terdapat function.
+2. function calculateCirlcle digunakan untuk proses pemilihan phi dan callback ke function lain.
+3. function area dan circumference digunakan untuk proses perhitungan dan mereturn hasilnya.
+4. diluar function terdapat pemanggilan function untuk menginput parameternya.
+
