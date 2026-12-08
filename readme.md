@@ -41,3 +41,15 @@ o2-->s2
 3. function area dan circumference digunakan untuk proses perhitungan dan mereturn hasilnya.
 4. diluar function terdapat pemanggilan function untuk menginput parameternya.
 
+## MINITASK REMOTE REPOSITORY
+
+1. Memberikan branch pada remote repository existing berdasarkan yang sudah dilakukan
+2. Nama branch :
+   - basic
+   - function
+   - object-with-method
+   - callback
+3. Push seluruh branch ke remote repository/origin
+4. Menggunakan tugas javascript1 mengembalikan ke awal pembuatan
+
+
