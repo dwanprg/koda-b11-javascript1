@@ -1,5 +1,5 @@
 //callback lingkaran
-function calculateCirlcle(r, cb) {
+function calculateCircle(r, cb) {
   let pi;
   if (r % 7 === 0) {
     pi = 22 / 7;
@@ -19,8 +19,8 @@ function circumference(r, pi) {
   return circumference;
 }
 
-calculateCirlcle(7, area); // Result Area
-calculateCirlcle(7, circumference); // Result Circumference
+calculateCircle(7, area); // Result Area
+calculateCircle(7, circumference); // Result Circumference
 
 
 
